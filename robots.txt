@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedhossamm30.github.io/cv-maker/sitemap.xml
+Sitemap: https://mohamedhossamm30.github.io/products/sitemap.xml
